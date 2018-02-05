@@ -1,4 +1,4 @@
-#EXTM3U tvg-shift=+5
+#EXTM3U
 #EXTINF:-1 GROUP-TITLE="NACIONALES",NACIONALES
 #EXTINF:-1 tvg-id="AZTECA UNO"tvg-logo="http://y.cdn.entutele.com/media/channels/big/gala-tv.gif" group-title="NACIONALES", AZTECA 13
 http://aztecalive-lh.akamaihd.net/i/0qm7cjvop_1@502476/master.m3u8
